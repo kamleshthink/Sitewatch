@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlmodel
+pydantic-settings
+pillow
+numpy
+opencv-python-headless
+ultralytics>=8.4.200
+google-genai>=2.0
+python-dotenv
+pytest
+httpx
